@@ -7,6 +7,7 @@ const PUBLIC_EXACT_PATHS = new Set([
   '/auth/login',
   '/auth/callback',
   '/api/webhooks/id',
+  '/api/internal/members',
   '/robots.txt',
 ]);
 

@@ -71,6 +71,9 @@ export const config = {
   get webhookSecret(): string {
     return getEnv('WEBHOOK_SECRET', '');
   },
+  get directoryApiSecret(): string {
+    return getEnv('DIRECTORY_API_SECRET', '');
+  },
   get redirectUri(): string {
     return `${this.publicUrl}/auth/callback`;
   },
